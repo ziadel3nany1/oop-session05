@@ -128,6 +128,90 @@
             #endregion
 
             #endregion
+
+            #region Practical Question
+            DeliveryUtilities.PrintSystemTitle();
+
+            StandardShipment standard = new StandardShipment("STD111","Laptop",24,50,"Cairo","Abbas",11);
+            ExpressShipment express = new ExpressShipment("STD222", "Computer", 55, 100, "Giza", "El Doky", 22,100);
+            InternationalShipment international = new InternationalShipment("STD333", "Mobile", 10, 25, "London", "Arcenal", 33, "U.K", 200);
+
+            Console.WriteLine($"\nTotal Shipments are created {Shipment.TotalShipmentsCreated}\n");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Object Coping");
+            DeliveryUtilities.PrintSeparator();
+            Shipment assign = standard;
+            Console.WriteLine(assign.TrackingCode);
+            Console.WriteLine(standard.TrackingCode);
+            Console.WriteLine($"Same Object : {assign.Equals(standard)}");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Shallow Coping");
+            DeliveryUtilities.PrintSeparator();
+
+            Shipment shallowCopy = standard.ShallowCopy();
+            Console.WriteLine($"\nOriginal Shipment Address : {standard.Destination.City}");
+            Console.WriteLine($"Copied Shipment Address : {shallowCopy.Destination.City}\n");
+
+            Console.WriteLine("Changing copied shipment address...");
+
+            shallowCopy.Destination = new DeliveryAddress("Alex","Elagamy",38);
+
+            Console.WriteLine($"\nOriginal Shipment Address : {standard.Destination.City}");
+            Console.WriteLine($"Copied Shipment Address : {shallowCopy.Destination.City}\n");
+            Console.WriteLine($"Same Delivery Address Object : {shallowCopy.Equals(standard)}\n");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Deep Coping");
+            DeliveryUtilities.PrintSeparator();
+
+            Shipment deepCopy = express.DeepCopy();
+            Console.WriteLine($"\nOriginal Shipment Address : {express.Destination.City}");
+            Console.WriteLine($"Copied Shipment Address : {deepCopy.Destination.City}\n");
+
+            Console.WriteLine("Changing copied shipment address...");
+
+            deepCopy.Destination = new DeliveryAddress("Alex", "Elagamy", 38);
+
+            Console.WriteLine($"\nOriginal Shipment Address : {express.Destination.City}");
+            Console.WriteLine($"Copied Shipment Address : {deepCopy.Destination.City}\n");
+            Console.WriteLine($"Same Delivery Address Object : {deepCopy.Equals(express)}\n");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Extension Methods");
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine(standard.GetSummary());
+            Console.WriteLine(express.GetSummary());
+            Console.WriteLine($"Is Delivered? {standard.IsDelivered()}");
+            Console.WriteLine($"Is Delivered? {express.IsDelivered()}");
+
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Tracking Status");
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine($"\nTracking status changed to:{standard.UpdateTrackingStatus("Out For Delivery")}\n");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Static Utilities");
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine($"\nTotal Shipments are created {Shipment.GetTotalShipmentsCreated()}\n");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Partial Method");
+            DeliveryUtilities.PrintSeparator();
+
+            Console.WriteLine($"\nTracking status changed to:{standard.UpdateTrackingStatus("Delivered")}\n");
+
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Assignment Completed");
+            DeliveryUtilities.PrintSeparator();
+
+
+
+
+
+            #endregion
         }
     }
 }
