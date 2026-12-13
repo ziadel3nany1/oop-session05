@@ -79,6 +79,30 @@
 
             #endregion
 
+            #region Question 4 || Extension Methods
+
+            #region A
+            //a.What is an Extension Method?
+            //Is a special kind of static method that allows you to add new methods to existing types without modifying the original type or creating a new derived type.
+            #endregion
+
+            #region B
+            //b.What keyword must be used in the first parameter of an extension method?
+            // The first parameter of an extension method must be preceded by the this keyword.
+            #endregion
+
+            #region C
+            //c.Where must an extension method be declared?
+            // An extension method must be declared in a static class.
+            #endregion
+
+            #region D
+            //d.Can an extension method access private members of the class it extends?
+            // No, an extension method cannot access private members of the class it extends.
+            #endregion
+
+            #endregion
+
             #endregion
         }
     }
