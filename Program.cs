@@ -26,6 +26,35 @@
             #endregion
 
             #endregion
+
+            #region Question 2 || Shallow Copy vs Deep Copy
+
+            #region A
+            //a.What is a Shallow Copy?
+            // A shallow copy creates a new object that is a copy of the original object.
+            #endregion
+
+            #region B
+            //b.What is a Deep Copy?
+            // A deep copy creates a new object that is a copy of the original object and all the objects it references.
+            #endregion
+
+            #region C
+            //c.What happens to reference-type members when a Shallow Copy is created?
+            // When a shallow copy is created, the reference-type members of the original object are not copied.
+            #endregion
+
+            #region D
+            //d.What happens to reference-type members when a Deep Copy is created?
+            // When a deep copy is created, the reference-type members of the original object are also copied.
+            #endregion
+
+            #region E
+            //e. Give one situation where Deep Copy would be safer than Shallow Copy.
+            // when you want to create a copy of an object that has reference-type members.
+            #endregion
+            #endregion
+
             #endregion
         }
     }
