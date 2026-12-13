@@ -55,6 +55,30 @@
             #endregion
             #endregion
 
+            #region Question 3 || Static Members
+
+            #region A
+            //a.What is a static field, and how is it different from an instance field?
+            // A static field is a field that belongs to the class itself, rather than to any specific instance of the class.
+            #endregion
+
+            #region B
+            //b.What is a static method? Can a static method directly access instance members?
+            // A static method is a method that belongs to the class itself, rather than to any specific instance of the class.
+            #endregion
+
+            #region C
+            //c.What is a static constructor, and when is it executed?
+            // A static constructor is a special constructor that is used to initialize static members of a class.
+            #endregion
+
+            #region D
+            //d.What is a static class? Can you create an object from a static class?
+            // A static class is a class that cannot be instantiated and can only contain static members.
+            #endregion
+
+            #endregion
+
             #endregion
         }
     }
