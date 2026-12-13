@@ -103,6 +103,30 @@
 
             #endregion
 
+            #region Question 5 || Partial Classes and Methods
+
+            #region A
+            //a.What is a Partial Class?
+            //Is a class that can be split into multiple files, allowing for better organization and collaboration in large projects.
+            #endregion
+
+            #region B
+            //b.Why would a developer split one class into multiple files?
+            //To improve code organization, readability, and maintainability.
+            #endregion
+
+            #region C
+            //c.What is a Partial Method?
+            //Is a method that can be defined in one part of a partial class and implemented in another part of the same partial class.
+            #endregion
+
+            #region D
+            //d.What happens if a declared partial method has no implementation?
+            // If a declared partial method has no implementation, it will be ignored by the compiler and will not generate any code.
+            #endregion
+
+            #endregion
+
             #endregion
         }
     }
